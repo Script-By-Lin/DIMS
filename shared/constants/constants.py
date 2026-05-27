@@ -1,0 +1,25 @@
+"""Shared constants used across the application."""
+
+# Pagination defaults
+DEFAULT_PAGE_SIZE = 20
+MAX_PAGE_SIZE = 100
+
+# JWT
+JWT_ALGORITHM = "HS256"
+ACCESS_TOKEN_EXPIRE_MINUTES = 30
+REFRESH_TOKEN_EXPIRE_DAYS = 7
+
+# Rate limiting
+RATE_LIMIT_REQUESTS = 100
+RATE_LIMIT_WINDOW_SECONDS = 60
+
+# Stock alerts
+LOW_STOCK_THRESHOLD = 10
+CRITICAL_STOCK_THRESHOLD = 5
+
+# API versioning
+API_V1_PREFIX = "/api"
+
+# Movement types
+MOVEMENT_TYPE_IN = "IN"
+MOVEMENT_TYPE_OUT = "OUT"
